@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_vreme"
+        android:title="@string/prognoz_vreme_lab_9"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_iesire"
+        android:title="@string/nchide_aplica_ia"
+        app:showAsAction="never" />
+
+</menu>

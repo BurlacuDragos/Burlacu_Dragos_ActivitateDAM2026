@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Modulul8</string>
+    <string name="introdu_numele_ora_ului_ex_bucuresti">Introdu numele orașului (ex: Bucuresti)</string>
+    <string name="afi_eaz_cod_ora_i_temperaturi">Afișează Cod Oraș și Temperaturi</string>
+    <string name="verific_vremea_accuweather">Verifică Vremea (AccuWeather)</string>
+    <string name="nchide_aplica_ia">Închide aplicația</string>
+    <string name="prognoz_vreme_lab_9">Prognoză Vreme (Lab 9)</string>
+</resources>
