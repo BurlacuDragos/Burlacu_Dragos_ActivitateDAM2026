@@ -22,7 +22,7 @@ import java.util.concurrent.Executors;
 
 public class VremeActivity extends AppCompatActivity {
 
-    private static final String API_KEY = "zpka_5dd82770054d4bb2b77ce39c039eb2a5_57283ff7";
+    private static final String API_KEY = "";
 
     private EditText etOras;
     private Spinner spZile;
